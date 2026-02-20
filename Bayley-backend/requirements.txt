@@ -1,0 +1,19 @@
+# El Framework y el Servidor
+fastapi
+uvicorn
+
+# El Cerebro (Google Gemini SDK moderno)
+google-genai
+
+# Las Manos (Cliente HTTP asíncrono)
+httpx
+
+# La Bóveda (Validación y lectura segura del .env)
+pydantic-settings
+
+# La Memoria a Corto Plazo (Redis)
+redis
+
+# La Memoria a Largo Plazo (PostgreSQL Asíncrono + ORM)
+asyncpg
+SQLAlchemy
